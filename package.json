@@ -1,0 +1,30 @@
+{
+  "name": "experience-orbs",
+  "version": "0.0.0-m0",
+  "private": true,
+  "description": "Experience Orbs — M0 Orb Interaction Experiment (development-only lab + reusable orb engine)",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lab:dev": "node scripts/build-lab.mjs --serve",
+    "lab:build": "node scripts/build-lab.mjs",
+    "lab:preview": "node e2e/serve.mjs 4173",
+    "test": "node scripts/test-unit.mjs",
+    "typecheck": "tsc -p tsconfig.json --typeRoots ./node_modules/@types --types node",
+    "test:e2e": "node scripts/build-lab.mjs && node e2e/m0.e2e.mjs",
+    "evidence:video": "node e2e/record-demo.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "*",
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0",
+    "typescript": "6.0.3"
+  },
+  "comment": "Versions above are the ones actually installed and used in the M0 environment. Vite, Vitest, @vitejs/plugin-react, @types/react and @types/react-dom are NOT included: the package registry was unreachable during M0. Add and pin them at M1 initialization (see docs/milestones/M0_Report.md, deviation D-1)."
+}

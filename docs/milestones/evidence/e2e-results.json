@@ -1,0 +1,775 @@
+{
+  "meta": {
+    "chrome": "158.0.8127.88",
+    "date": "2026-12-01T22:02:02.212Z",
+    "node": "v22.23.5"
+  },
+  "results": [
+    {
+      "id": "E01",
+      "name": "Lab loads without console/page errors; empty bowl shows 0 memories",
+      "result": "PASS",
+      "evidence": "no errors; \"0 memories collected\"",
+      "ms": 384
+    },
+    {
+      "id": "E02",
+      "name": "First orb (0→1, Joy): 980ms timeline, centered landing, count updates once at settle",
+      "result": "PASS",
+      "evidence": "elapsed 1018ms; phases {\"closing\":0,\"appearing\":184,\"falling\":318,\"settling\":751}; x=328; after-settle anims=0; frames 62, median 16.7ms",
+      "ms": 1462
+    },
+    {
+      "id": "E03a-desktop",
+      "name": "In-browser motion 0→1 single @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap Infinitypx, min wall slack 3.01u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1289
+    },
+    {
+      "id": "E03b-desktop",
+      "name": "In-browser motion 1→2 mixed @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 1.67px, min wall slack 3.01u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1348
+    },
+    {
+      "id": "E03c-desktop",
+      "name": "In-browser motion 4→5 neutral @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 1.04px, min wall slack 3.01u, max below target 0.00px, r=47, 61 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1303
+    },
+    {
+      "id": "E03d-desktop",
+      "name": "In-browser motion 9→10 mixed (W08 B) @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 1.00px, min wall slack 97.37u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1320
+    },
+    {
+      "id": "E03e-desktop",
+      "name": "In-browser motion 11→12 tier change 47→42 @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 1.01px, min wall slack 158.10u, max below target 0.00px, r=42, 61 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1332
+    },
+    {
+      "id": "E03f-desktop",
+      "name": "In-browser motion 15→16 dense @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 1.00px, min wall slack 79.17u, max below target 0.00px, r=40, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1369
+    },
+    {
+      "id": "E03g-desktop",
+      "name": "In-browser motion 18→19 tier change 38→34 @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 1.00px, min wall slack 68.30u, max below target 0.00px, r=34, 61 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1340
+    },
+    {
+      "id": "E03h-desktop",
+      "name": "In-browser motion 19→20 full @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 1.16px, min wall slack 3.00u, max below target 0.00px, r=34, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1353
+    },
+    {
+      "id": "E03i-desktop",
+      "name": "In-browser motion 20→21 overflow @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 1.16px, min wall slack 3.00u, max below target 0.00px, r=34, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1388
+    },
+    {
+      "id": "E03a-mobile",
+      "name": "In-browser motion 0→1 single @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap Infinitypx, min wall slack 3.07u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1320
+    },
+    {
+      "id": "E03b-mobile",
+      "name": "In-browser motion 1→2 mixed @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 0.82px, min wall slack 3.06u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1320
+    },
+    {
+      "id": "E03c-mobile",
+      "name": "In-browser motion 4→5 neutral @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 0.50px, min wall slack 3.05u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1354
+    },
+    {
+      "id": "E03d-mobile",
+      "name": "In-browser motion 9→10 mixed (W08 B) @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 0.48px, min wall slack 97.38u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1314
+    },
+    {
+      "id": "E03e-mobile",
+      "name": "In-browser motion 11→12 tier change 47→42 @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 0.48px, min wall slack 158.13u, max below target 0.00px, r=42, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1332
+    },
+    {
+      "id": "E03f-mobile",
+      "name": "In-browser motion 15→16 dense @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 0.48px, min wall slack 79.21u, max below target 0.00px, r=40, 61 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1290
+    },
+    {
+      "id": "E03g-mobile",
+      "name": "In-browser motion 18→19 tier change 38→34 @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 0.47px, min wall slack 68.31u, max below target 0.00px, r=34, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1351
+    },
+    {
+      "id": "E03h-mobile",
+      "name": "In-browser motion 19→20 full @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 0.55px, min wall slack 3.01u, max below target 0.00px, r=34, 62 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1334
+    },
+    {
+      "id": "E03i-mobile",
+      "name": "In-browser motion 20→21 overflow @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target",
+      "result": "PASS",
+      "evidence": "min orb gap 0.55px, min wall slack 3.01u, max below target 0.00px, r=34, 61 frames (median 16.7ms, >25ms: 0)",
+      "ms": 1353
+    },
+    {
+      "id": "E03s-16",
+      "name": "Stable slot policy (proposal) 16→17 @1536px: no penetration, invariants PASS, all IDs kept",
+      "result": "PASS",
+      "evidence": "min orb gap 1.00px, wall slack 154.25u, r=38",
+      "ms": 1415
+    },
+    {
+      "id": "E03s-20",
+      "name": "Stable slot policy (proposal) 20→21 @1536px: no penetration, invariants PASS, all IDs kept",
+      "result": "PASS",
+      "evidence": "min orb gap 1.16px, wall slack 3.00u, r=34",
+      "ms": 1395
+    },
+    {
+      "id": "E03s-27",
+      "name": "Stable slot policy (proposal) 27→28 @1536px: no penetration, invariants PASS, all IDs kept",
+      "result": "PASS",
+      "evidence": "min orb gap 1.16px, wall slack 3.00u, r=34",
+      "ms": 1416
+    },
+    {
+      "id": "E04",
+      "name": "Rapid ×5 requests: exactly one orb created, 4 rejected by synchronous guard",
+      "result": "PASS",
+      "evidence": "total 3→4, rejected=4, animated DOM nodes during run=1, runs=1 (active during: syn-0004)",
+      "ms": 1291
+    },
+    {
+      "id": "E05",
+      "name": "Cancel mid-fall: finalizes once, orb shown at final position, no leftover animations",
+      "result": "PASS",
+      "evidence": "reason cancelled at 361ms; 6 static orbs; 0 running animations",
+      "ms": 774
+    },
+    {
+      "id": "E06",
+      "name": "Missing animation finish event (fall paused): watchdog finalizes at ~1180ms",
+      "result": "PASS",
+      "evidence": "watchdog at 1181ms; orb finalized; total 3",
+      "ms": 1443
+    },
+    {
+      "id": "E07",
+      "name": "Viewport resize mid-fall (1536→900): finalize once, rescaled final layout",
+      "result": "PASS",
+      "evidence": "reason resize; bowl 656→560px; 8 orbs; invariants PASS",
+      "ms": 623
+    },
+    {
+      "id": "E08",
+      "name": "Hidden page (visibilitychange) mid-run: finalize once",
+      "result": "PASS",
+      "evidence": "reason hidden at 322ms; total 4",
+      "ms": 599
+    },
+    {
+      "id": "E09",
+      "name": "prefers-reduced-motion from start: no closing/fall animation, final state immediately",
+      "result": "PASS",
+      "evidence": "elapsed 0.0ms; count 7 immediately; 0 running animations; no simulated modal",
+      "ms": 342
+    },
+    {
+      "id": "E10",
+      "name": "Reduced motion switched on mid-run: finalize once, same final state",
+      "result": "PASS",
+      "evidence": "reason reduced-motion at 358ms",
+      "ms": 623
+    },
+    {
+      "id": "E11",
+      "name": "Seeding restored data never plays a fall; replay re-runs motion without changing data",
+      "result": "PASS",
+      "evidence": "seed 20: 0 runs; replay: completed in 840ms (no modal), layout identical, total 20",
+      "ms": 1476
+    },
+    {
+      "id": "E12",
+      "name": "Overflow 20→21 and 40: last 20 visible, all logical IDs preserved, accurate total",
+      "result": "PASS",
+      "evidence": "21: hidden [syn-0001], note \"Showing 20 of 21 memories.\"; 40: visible syn-0021…syn-0040, 20 hidden, total 40",
+      "ms": 1357
+    },
+    {
+      "id": "E13",
+      "name": "Deterministic layout for identical ordered inputs (reload + reseed)",
+      "result": "PASS",
+      "evidence": "16-orb layout byte-identical across reload (r=40)",
+      "ms": 358
+    },
+    {
+      "id": "E14-1536",
+      "name": "Responsive 1536×1024: bowl 656px, no horizontal scroll, 20 orbs valid",
+      "result": "PASS",
+      "evidence": "bowl 656px, stroke 4px, 20-orb diameter 68.0px, scrollWidth 1536≤1536",
+      "ms": 714
+    },
+    {
+      "id": "E14-1024",
+      "name": "Responsive 1024×768: bowl 656px, no horizontal scroll, 20 orbs valid",
+      "result": "PASS",
+      "evidence": "bowl 656px, stroke 4px, 20-orb diameter 68.0px, scrollWidth 1024≤1024",
+      "ms": 684
+    },
+    {
+      "id": "E14-1023",
+      "name": "Responsive 1023×900: bowl 560px, no horizontal scroll, 20 orbs valid",
+      "result": "PASS",
+      "evidence": "bowl 560px, stroke 3px, 20-orb diameter 58.0px, scrollWidth 1023≤1023",
+      "ms": 703
+    },
+    {
+      "id": "E14-820",
+      "name": "Responsive 820×1000: bowl 560px, no horizontal scroll, 20 orbs valid",
+      "result": "PASS",
+      "evidence": "bowl 560px, stroke 3px, 20-orb diameter 58.0px, scrollWidth 820≤820",
+      "ms": 693
+    },
+    {
+      "id": "E14-768",
+      "name": "Responsive 768×1000: bowl 560px, no horizontal scroll, 20 orbs valid",
+      "result": "PASS",
+      "evidence": "bowl 560px, stroke 3px, 20-orb diameter 58.0px, scrollWidth 768≤768",
+      "ms": 701
+    },
+    {
+      "id": "E14-767",
+      "name": "Responsive 767×900: bowl 310px, no horizontal scroll, 20 orbs valid",
+      "result": "PASS",
+      "evidence": "bowl 310px, stroke 2px, 20-orb diameter 32.1px, scrollWidth 767≤767",
+      "ms": 715
+    },
+    {
+      "id": "E14-390",
+      "name": "Responsive 390×844: bowl 310px, no horizontal scroll, 20 orbs valid",
+      "result": "PASS",
+      "evidence": "bowl 310px, stroke 2px, 20-orb diameter 32.1px, scrollWidth 390≤390",
+      "ms": 679
+    },
+    {
+      "id": "E14-320",
+      "name": "Responsive 320×640: bowl 288px, no horizontal scroll, 20 orbs valid",
+      "result": "PASS",
+      "evidence": "bowl 288px, stroke 2px, 20-orb diameter 29.8px, scrollWidth 320≤320",
+      "ms": 646
+    },
+    {
+      "id": "E15",
+      "name": "Hover / focus / selected rings do not change orb geometry",
+      "result": "PASS",
+      "evidence": "bounding box unchanged across hover/selected/focus; aria-pressed=true; name \"Test orb 0005, Nostalgia\"",
+      "ms": 1177
+    },
+    {
+      "id": "E16",
+      "name": "StrictMode: one add → exactly one run and one animated node",
+      "result": "PASS",
+      "evidence": "animated nodes 1, runs 1, total 1",
+      "ms": 1321
+    },
+    {
+      "id": "E17",
+      "name": "Timing accuracy over 5 consecutive runs (desktop, 1×)",
+      "result": "PASS",
+      "evidence": "elapsed 1020/1011/1027/1028/1025 ms; mean phase starts appearing 192, falling 326, settling 759 ms",
+      "ms": 5534
+    },
+    {
+      "id": "E18",
+      "name": "Packing performance in browser (cold cache 1–20 and warm)",
+      "result": "PASS",
+      "evidence": "cold total 9.10 ms · cold max 2.70 ms · warm max 0.000 ms",
+      "ms": 350
+    }
+  ],
+  "motionTable": [
+    {
+      "scenario": "0→1 single",
+      "viewport": "desktop",
+      "frames": 62,
+      "visibleFrames": 50,
+      "minPairPx": null,
+      "minWallU": 3.0140009690466556,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.69999999999999,
+      "p95FrameMs": 16.700000000000045,
+      "longFrames": 0,
+      "radius": 47,
+      "elapsed": 1022.8999999999069,
+      "reason": "completed"
+    },
+    {
+      "scenario": "1→2 mixed",
+      "viewport": "desktop",
+      "frames": 62,
+      "visibleFrames": 50,
+      "minPairPx": 1.6748695534125062,
+      "minWallU": 3.0137593050140836,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.699999999999932,
+      "p95FrameMs": 16.799999999999955,
+      "longFrames": 0,
+      "radius": 47,
+      "elapsed": 1021,
+      "reason": "completed"
+    },
+    {
+      "scenario": "4→5 neutral",
+      "viewport": "desktop",
+      "frames": 61,
+      "visibleFrames": 49,
+      "minPairPx": 1.037555539326803,
+      "minWallU": 3.0127779802711245,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.699999999999932,
+      "p95FrameMs": 16.700000000000045,
+      "longFrames": 0,
+      "radius": 47,
+      "elapsed": 1003.5999999998603,
+      "reason": "completed"
+    },
+    {
+      "scenario": "9→10 mixed (W08 B)",
+      "viewport": "desktop",
+      "frames": 62,
+      "visibleFrames": 50,
+      "minPairPx": 1,
+      "minWallU": 97.3662548200341,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.699999999999932,
+      "p95FrameMs": 16.799999999999955,
+      "longFrames": 0,
+      "radius": 47,
+      "elapsed": 1022.5,
+      "reason": "completed"
+    },
+    {
+      "scenario": "11→12 tier change 47→42",
+      "viewport": "desktop",
+      "frames": 61,
+      "visibleFrames": 49,
+      "minPairPx": 1.008277400277322,
+      "minWallU": 158.10287735413326,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.69999999999999,
+      "p95FrameMs": 16.800000000000068,
+      "longFrames": 0,
+      "radius": 42,
+      "elapsed": 1001.5999999998603,
+      "reason": "completed"
+    },
+    {
+      "scenario": "15→16 dense",
+      "viewport": "desktop",
+      "frames": 62,
+      "visibleFrames": 50,
+      "minPairPx": 0.9975058089175093,
+      "minWallU": 79.16607181250988,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.699999999999932,
+      "p95FrameMs": 16.799999999999955,
+      "longFrames": 0,
+      "radius": 40,
+      "elapsed": 1021.6999999999534,
+      "reason": "completed"
+    },
+    {
+      "scenario": "18→19 tier change 38→34",
+      "viewport": "desktop",
+      "frames": 61,
+      "visibleFrames": 49,
+      "minPairPx": 0.9967234842532378,
+      "minWallU": 68.29898113858998,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.699999999999932,
+      "p95FrameMs": 16.700000000000045,
+      "longFrames": 0,
+      "radius": 34,
+      "elapsed": 1000.8000000000466,
+      "reason": "completed"
+    },
+    {
+      "scenario": "19→20 full",
+      "viewport": "desktop",
+      "frames": 62,
+      "visibleFrames": 49,
+      "minPairPx": 1.1618417305561621,
+      "minWallU": 3.0020817946554246,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.699999999999932,
+      "p95FrameMs": 16.700000000000045,
+      "longFrames": 0,
+      "radius": 34,
+      "elapsed": 1012.5999999998603,
+      "reason": "completed"
+    },
+    {
+      "scenario": "20→21 overflow",
+      "viewport": "desktop",
+      "frames": 62,
+      "visibleFrames": 50,
+      "minPairPx": 1.1618417305561621,
+      "minWallU": 3.0020817946554246,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.699999999999932,
+      "p95FrameMs": 16.700000000000045,
+      "longFrames": 0,
+      "radius": 34,
+      "elapsed": 1019.6999999999534,
+      "reason": "completed"
+    },
+    {
+      "scenario": "0→1 single",
+      "viewport": "mobile",
+      "frames": 62,
+      "visibleFrames": 50,
+      "minPairPx": null,
+      "minWallU": 3.0661167098004682,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.69999999999999,
+      "p95FrameMs": 16.700000000000045,
+      "longFrames": 0,
+      "radius": 47,
+      "elapsed": 1021.9000000001397,
+      "reason": "completed"
+    },
+    {
+      "scenario": "1→2 mixed",
+      "viewport": "mobile",
+      "frames": 62,
+      "visibleFrames": 50,
+      "minPairPx": 0.8186788496192676,
+      "minWallU": 3.0557324220439455,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.699999999999932,
+      "p95FrameMs": 16.799999999999955,
+      "longFrames": 0,
+      "radius": 47,
+      "elapsed": 1023.5,
+      "reason": "completed"
+    },
+    {
+      "scenario": "4→5 neutral",
+      "viewport": "mobile",
+      "frames": 62,
+      "visibleFrames": 50,
+      "minPairPx": 0.49529703104615663,
+      "minWallU": 3.0549393765270594,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.69999999999999,
+      "p95FrameMs": 16.799999999999955,
+      "longFrames": 0,
+      "radius": 47,
+      "elapsed": 1020.2000000001863,
+      "reason": "completed"
+    },
+    {
+      "scenario": "9→10 mixed (W08 B)",
+      "viewport": "mobile",
+      "frames": 62,
+      "visibleFrames": 50,
+      "minPairPx": 0.48125043511556953,
+      "minWallU": 97.37809778906923,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.699999999999932,
+      "p95FrameMs": 16.799999999999955,
+      "longFrames": 0,
+      "radius": 47,
+      "elapsed": 1023.5,
+      "reason": "completed"
+    },
+    {
+      "scenario": "11→12 tier change 47→42",
+      "viewport": "mobile",
+      "frames": 62,
+      "visibleFrames": 50,
+      "minPairPx": 0.4793425961093547,
+      "minWallU": 158.13382419175448,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.699999999999932,
+      "p95FrameMs": 16.700000000000045,
+      "longFrames": 0,
+      "radius": 42,
+      "elapsed": 1014.2999999998137,
+      "reason": "completed"
+    },
+    {
+      "scenario": "15→16 dense",
+      "viewport": "mobile",
+      "frames": 61,
+      "visibleFrames": 49,
+      "minPairPx": 0.4777290149339777,
+      "minWallU": 79.2071558378837,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.699999999999932,
+      "p95FrameMs": 16.799999999999955,
+      "longFrames": 0,
+      "radius": 40,
+      "elapsed": 1004.7999999998137,
+      "reason": "completed"
+    },
+    {
+      "scenario": "18→19 tier change 38→34",
+      "viewport": "mobile",
+      "frames": 62,
+      "visibleFrames": 50,
+      "minPairPx": 0.47022183277979934,
+      "minWallU": 68.31057942733335,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.69999999999999,
+      "p95FrameMs": 16.700000000000045,
+      "longFrames": 0,
+      "radius": 34,
+      "elapsed": 1013.1999999999534,
+      "reason": "completed"
+    },
+    {
+      "scenario": "19→20 full",
+      "viewport": "mobile",
+      "frames": 62,
+      "visibleFrames": 50,
+      "minPairPx": 0.5542233785474124,
+      "minWallU": 3.00660492521272,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.69999999999999,
+      "p95FrameMs": 16.799999999999955,
+      "longFrames": 0,
+      "radius": 34,
+      "elapsed": 1022.8000000000466,
+      "reason": "completed"
+    },
+    {
+      "scenario": "20→21 overflow",
+      "viewport": "mobile",
+      "frames": 61,
+      "visibleFrames": 49,
+      "minPairPx": 0.5542233785474124,
+      "minWallU": 3.00660492521272,
+      "maxBelowTargetPx": 0,
+      "monotonicDescent": true,
+      "medianFrameMs": 16.699999999999932,
+      "p95FrameMs": 16.700000000000045,
+      "longFrames": 0,
+      "radius": 34,
+      "elapsed": 1004.3999999999069,
+      "reason": "completed"
+    }
+  ],
+  "responsive": [
+    {
+      "viewport": "1536×1024",
+      "bowl": 656,
+      "stroke": "4px",
+      "orbDiameter20": 68
+    },
+    {
+      "viewport": "1024×768",
+      "bowl": 656,
+      "stroke": "4px",
+      "orbDiameter20": 68
+    },
+    {
+      "viewport": "1023×900",
+      "bowl": 560,
+      "stroke": "3px",
+      "orbDiameter20": 58.046875
+    },
+    {
+      "viewport": "820×1000",
+      "bowl": 560,
+      "stroke": "3px",
+      "orbDiameter20": 58.046875
+    },
+    {
+      "viewport": "768×1000",
+      "bowl": 560,
+      "stroke": "3px",
+      "orbDiameter20": 58.046875
+    },
+    {
+      "viewport": "767×900",
+      "bowl": 310,
+      "stroke": "2px",
+      "orbDiameter20": 32.125
+    },
+    {
+      "viewport": "390×844",
+      "bowl": 310,
+      "stroke": "2px",
+      "orbDiameter20": 32.125
+    },
+    {
+      "viewport": "320×640",
+      "bowl": 288,
+      "stroke": "2px",
+      "orbDiameter20": 29.84375
+    }
+  ],
+  "timingRuns": [
+    {
+      "token": 1,
+      "id": "syn-0001",
+      "reason": "completed",
+      "reservedAt": 185.39999999990687,
+      "playedAt": 189.5,
+      "endedAt": 1207.1999999999534,
+      "elapsed": 1017.6999999999534,
+      "phaseStarts": {
+        "closing": 0.19999999995343387,
+        "appearing": 184.29999999981374,
+        "falling": 317.5999999998603,
+        "settling": 750.8999999999069
+      },
+      "timeScale": 1
+    }
+  ],
+  "packingNote": "cold total 16.60 ms · cold max 3.80 ms · warm max 0.000 ms | cold total 9.50 ms · cold max 3.10 ms · warm max 0.100 ms | cold total 9.10 ms · cold max 2.70 ms · warm max 0.000 ms",
+  "strips": {
+    "firstOrb": [
+      {
+        "label": "01 save success · modal open (0ms)",
+        "file": "F1-first-orb-joy-01.png"
+      },
+      {
+        "label": "02 modal closing (~90ms)",
+        "file": "F1-first-orb-joy-02.png"
+      },
+      {
+        "label": "03 orb appears (~240ms)",
+        "file": "F1-first-orb-joy-03.png"
+      },
+      {
+        "label": "04 falling (~430ms)",
+        "file": "F1-first-orb-joy-04.png"
+      },
+      {
+        "label": "05 falling (~600ms)",
+        "file": "F1-first-orb-joy-05.png"
+      },
+      {
+        "label": "06 contact / rebound (~760ms)",
+        "file": "F1-first-orb-joy-06.png"
+      },
+      {
+        "label": "07 settled (980ms)",
+        "file": "F1-first-orb-joy-07.png"
+      }
+    ],
+    "mixed9to10": [
+      {
+        "label": "01 save success · modal open (0ms)",
+        "file": "F2-9to10-joy-nostalgia-01.png"
+      },
+      {
+        "label": "02 modal closing (~90ms)",
+        "file": "F2-9to10-joy-nostalgia-02.png"
+      },
+      {
+        "label": "03 orb appears (~240ms)",
+        "file": "F2-9to10-joy-nostalgia-03.png"
+      },
+      {
+        "label": "04 falling (~430ms)",
+        "file": "F2-9to10-joy-nostalgia-04.png"
+      },
+      {
+        "label": "05 falling (~600ms)",
+        "file": "F2-9to10-joy-nostalgia-05.png"
+      },
+      {
+        "label": "06 contact / rebound (~760ms)",
+        "file": "F2-9to10-joy-nostalgia-06.png"
+      },
+      {
+        "label": "07 settled (980ms)",
+        "file": "F2-9to10-joy-nostalgia-07.png"
+      }
+    ],
+    "mobile19to20": [
+      {
+        "label": "01 save success · modal open (0ms)",
+        "file": "F3-mobile-19to20-01.png"
+      },
+      {
+        "label": "02 modal closing (~90ms)",
+        "file": "F3-mobile-19to20-02.png"
+      },
+      {
+        "label": "03 orb appears (~240ms)",
+        "file": "F3-mobile-19to20-03.png"
+      },
+      {
+        "label": "04 falling (~430ms)",
+        "file": "F3-mobile-19to20-04.png"
+      },
+      {
+        "label": "05 falling (~600ms)",
+        "file": "F3-mobile-19to20-05.png"
+      },
+      {
+        "label": "06 contact / rebound (~760ms)",
+        "file": "F3-mobile-19to20-06.png"
+      },
+      {
+        "label": "07 settled (980ms)",
+        "file": "F3-mobile-19to20-07.png"
+      }
+    ]
+  }
+}

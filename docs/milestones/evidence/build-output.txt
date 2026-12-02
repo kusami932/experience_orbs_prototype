@@ -1,0 +1,8 @@
+
+  dist-lab/main.js       215.0kb
+  dist-lab/main.css        9.9kb
+  dist-lab/main.js.map   994.8kb
+  dist-lab/main.css.map   20.7kb
+
+⚡ Done in 76ms
+built: main.js 215.0 KiB, main.css 9.9 KiB

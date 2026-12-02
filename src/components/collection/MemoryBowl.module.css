@@ -1,0 +1,88 @@
+/* Bowl stage: normalized 656 × 364 (bowl + 118 headroom), scaled uniformly to the measured width. */
+.stage {
+  position: relative;
+  /* height is set inline from the measured width (aspect 656:364) */
+  overflow: visible;
+}
+
+.outline {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.outline path {
+  fill: none;
+  stroke: var(--color-bowl);
+  stroke-width: var(--bowl-stroke);
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+
+/* Static orb: native button positioned by its center. Rings never change geometry. */
+.orb {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-orb);
+  background: transparent;
+  cursor: pointer;
+  transition: box-shadow var(--duration-feedback) var(--ease-enter);
+}
+
+.fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-orb);
+  pointer-events: none;
+}
+
+.orb:hover {
+  box-shadow: 0 0 0 1px var(--color-primary);
+}
+
+.orb[aria-pressed='true'] {
+  box-shadow: 0 0 0 var(--selected-ring-width) var(--color-primary);
+}
+
+.orb:focus-visible {
+  outline: var(--focus-width) dashed var(--color-focus);
+  outline-offset: var(--focus-offset);
+}
+
+.orb[aria-disabled='true'] {
+  cursor: default;
+}
+
+.orb[aria-disabled='true']:hover {
+  box-shadow: none;
+}
+
+/* Transient falling orb: anchored at its target; motion lives on the inner layer. */
+.animAnchor {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.motion {
+  width: 100%;
+  height: 100%;
+  opacity: 0; /* revealed by the appear animation */
+  will-change: transform, opacity;
+}
+
+.geometry {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}

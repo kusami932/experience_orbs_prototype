@@ -1,0 +1,213 @@
+/* Experience Orbs | Design System v1.0 | MVP v0.1
+   Token reference only. No application logic. Light mode only. */
+:root {
+  color-scheme: light;
+  --color-canvas: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-input: #F3F4F6;
+  --color-text: #242A34;
+  --color-muted: #626976;
+  --color-divider: #DDE1E7;
+  --color-control-border: #818A99;
+  --color-primary: #4166A4;
+  --color-primary-hover: #36558B;
+  --color-primary-pressed: #2D4776;
+  --color-primary-soft: #E1E9F5;
+  --color-hover: #F0F3F7;
+  --color-danger: #B43B42;
+  --color-danger-hover: #963139;
+  --color-danger-pressed: #7F2930;
+  --color-danger-soft: #FDF2F2;
+  --color-bowl: #A7AFBC;
+  --color-disabled-bg: #E1E5EB;
+  --color-disabled-text: #626976;
+  --color-tooltip: #242A34;
+  --color-on-action: #FFFFFF;
+  --color-focus: #4166A4;
+  --backdrop: rgba(36, 42, 52, 0.30);
+  --backdrop-nested: rgba(36, 42, 52, 0.23);
+  --emotion-joy: #F4C95D;
+  --emotion-sadness: #729AD6;
+  --emotion-anger: #E57373;
+  --emotion-calm: #81C7A3;
+  --emotion-nostalgia: #B39DDB;
+  --emotion-neutral: #C5C9CE;
+  --orb-gradient-angle: 135deg;
+  --font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --lh-heading: 1.3;
+  --lh-body: 1.6;
+  --lh-control: 1.4;
+  --lh-meta: 1.5;
+  --font-meta: .875rem;
+  --font-tooltip: .8125rem;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --radius-tooltip: 8px;
+  --radius-control: 12px;
+  --radius-dialog: 16px;
+  --radius-cta: 24px;
+  --radius-orb: 50%;
+  --border-width: 1px;
+  --focus-width: 2px;
+  --focus-offset: 3px;
+  --selected-ring-width: 2px;
+  --selected-ring-gap: 2px;
+  --target-min: 44px;
+  --emotion-orb-size: 32px;
+  --emotion-gap: 8px;
+  --emotion-one-row-min: 304px; /* 6×44 + 5×8; use actual container width */
+  --bowl-aspect: 656 / 246;
+  --collection-orb-ratio: 0.143;
+  --duration-welcome: 1600ms;
+  --duration-collection-transition: 350ms;
+  --duration-modal-enter: 220ms;
+  --duration-modal-exit: 180ms;
+  --duration-tutorial-step: 180ms;
+  --duration-feedback: 150ms;
+  --duration-tooltip-enter: 150ms;
+  --duration-tooltip-exit: 100ms;
+  --duration-row-pressed: 100ms;
+  --duration-orb-appear: 120ms;
+  --duration-orb-fall: 430ms;
+  --duration-orb-settle: 250ms;
+  --duration-orb-total: 800ms;
+  --duration-create-transition: 980ms;
+  --duration-limit-message: 2000ms; /* informational, not motion; retain in reduced motion */
+  --ease-enter: ease-out;
+  --ease-exit: ease-in;
+  /* Mobile base (320–767px) */
+  --font-brand: 1.25rem;
+  --font-collection-title: 1.375rem;
+  --font-count: .875rem;
+  --font-modal-title: 1.25rem;
+  --font-memory-title: 1.375rem;
+  --font-body: 1rem;
+  --font-control: 1rem;
+  --font-collection-cta: 1.125rem;
+  --font-secondary-action: .875rem;
+  --page-gutter: 16px;
+  --header-padding-y: 16px;
+  --collection-max: 100%;
+  --collection-cta-max: 100%;
+  --collection-cta-height: 52px;
+  --modal-max: 100%;
+  --modal-gutter: 16px;
+  --modal-padding: 16px;
+  --modal-radius: 16px;
+  --dialog-max: 100%;
+  --bowl-max-width: 310px;
+  --bowl-stroke: 2px;
+  --collection-orb-reference: 44px;
+  --detail-orb-size: 96px;
+  --list-orb-size: 38px;
+  --list-row-min: 72px;
+  --input-min-height: 48px;
+  --textarea-min-height: 112px;
+  --form-button-min-height: 48px;
+  --field-gap: 12px;
+}
+@media (min-width: 768px) {
+  :root {
+    --font-brand: 1.625rem;
+    --font-collection-title: 1.75rem;
+    --font-count: 1.125rem;
+    --font-modal-title: 1.375rem;
+    --font-memory-title: 1.5rem;
+    --font-body: 1rem;
+    --font-control: 1rem;
+    --font-collection-cta: 1.375rem;
+    --font-secondary-action: 1rem;
+    --page-gutter: clamp(24px, 3.125vw, 32px);
+    --header-padding-y: 20px;
+    --collection-max: 680px;
+    --collection-cta-max: 480px;
+    --collection-cta-height: 60px;
+    --modal-max: 600px;
+    --modal-gutter: 24px;
+    --modal-padding: 24px;
+    --modal-radius: 20px;
+    --dialog-max: 560px;
+    --bowl-max-width: 560px;
+    --bowl-stroke: 3px;
+    --collection-orb-reference: 80px;
+    --detail-orb-size: 116px;
+    --list-orb-size: 44px;
+    --list-row-min: 76px;
+    --input-min-height: 52px;
+    --textarea-min-height: 120px;
+    --form-button-min-height: 48px;
+    --field-gap: 16px;
+  }
+}
+@media (min-width: 1024px) {
+  :root {
+    --font-brand: 2rem;
+    --font-collection-title: 2rem;
+    --font-count: 1.25rem;
+    --font-modal-title: 1.5rem;
+    --font-memory-title: 1.75rem;
+    --font-body: 1.125rem;
+    --font-control: 1.125rem;
+    --font-collection-cta: 1.75rem;
+    --font-secondary-action: 1.25rem;
+    --page-gutter: clamp(32px, 3.65vw, 56px);
+    --header-padding-y: 24px;
+    --collection-max: 800px;
+    --collection-cta-max: 576px;
+    --collection-cta-height: 72px;
+    --modal-max: 744px;
+    --modal-gutter: 24px;
+    --modal-padding: 32px;
+    --modal-radius: 24px;
+    --dialog-max: 680px;
+    --bowl-max-width: 656px;
+    --bowl-stroke: 4px;
+    --collection-orb-reference: 94px;
+    --detail-orb-size: 128px;
+    --list-orb-size: 50px;
+    --list-row-min: 88px;
+    --input-min-height: 56px;
+    --textarea-min-height: 120px;
+    --form-button-min-height: 56px;
+    --field-gap: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-welcome: 0ms;
+    --duration-collection-transition: 0ms;
+    --duration-modal-enter: 0ms;
+    --duration-modal-exit: 0ms;
+    --duration-tutorial-step: 0ms;
+    --duration-feedback: 0ms;
+    --duration-tooltip-enter: 0ms;
+    --duration-tooltip-exit: 0ms;
+    --duration-row-pressed: 0ms;
+    --duration-orb-appear: 0ms;
+    --duration-orb-fall: 0ms;
+    --duration-orb-settle: 0ms;
+    --duration-orb-total: 0ms;
+    --duration-create-transition: 0ms;
+  }
+}
+/* Implementation notes:
+   Modal: width min(var(--modal-max), calc(100% - 2 * var(--modal-gutter)));
+   max-height: calc(100dvh - 2 * var(--modal-gutter)); use 100vh fallback and safe areas.
+   Orb mixed fill: linear-gradient(var(--orb-gradient-angle), var(--first-emotion), var(--second-emotion));
+   JS must explicitly finalize zero-duration animations; do not rely only on animationend.
+   Bowl packing and responsive density are technical decisions, not encoded here.
+*/

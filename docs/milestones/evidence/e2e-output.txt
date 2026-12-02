@@ -1,0 +1,47 @@
+PASS E01 Lab loads without console/page errors; empty bowl shows 0 memories — no errors; "0 memories collected"
+PASS E02 First orb (0→1, Joy): 980ms timeline, centered landing, count updates once at settle — elapsed 1018ms; phases {"closing":0,"appearing":184,"falling":318,"settling":751}; x=328; after-settle anims=0; frames 62, median 16.7ms
+PASS E03a-desktop In-browser motion 0→1 single @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap Infinitypx, min wall slack 3.01u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03b-desktop In-browser motion 1→2 mixed @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 1.67px, min wall slack 3.01u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03c-desktop In-browser motion 4→5 neutral @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 1.04px, min wall slack 3.01u, max below target 0.00px, r=47, 61 frames (median 16.7ms, >25ms: 0)
+PASS E03d-desktop In-browser motion 9→10 mixed (W08 B) @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 1.00px, min wall slack 97.37u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03e-desktop In-browser motion 11→12 tier change 47→42 @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 1.01px, min wall slack 158.10u, max below target 0.00px, r=42, 61 frames (median 16.7ms, >25ms: 0)
+PASS E03f-desktop In-browser motion 15→16 dense @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 1.00px, min wall slack 79.17u, max below target 0.00px, r=40, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03g-desktop In-browser motion 18→19 tier change 38→34 @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 1.00px, min wall slack 68.30u, max below target 0.00px, r=34, 61 frames (median 16.7ms, >25ms: 0)
+PASS E03h-desktop In-browser motion 19→20 full @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 1.16px, min wall slack 3.00u, max below target 0.00px, r=34, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03i-desktop In-browser motion 20→21 overflow @1536px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 1.16px, min wall slack 3.00u, max below target 0.00px, r=34, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03a-mobile In-browser motion 0→1 single @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap Infinitypx, min wall slack 3.07u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03b-mobile In-browser motion 1→2 mixed @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 0.82px, min wall slack 3.06u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03c-mobile In-browser motion 4→5 neutral @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 0.50px, min wall slack 3.05u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03d-mobile In-browser motion 9→10 mixed (W08 B) @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 0.48px, min wall slack 97.38u, max below target 0.00px, r=47, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03e-mobile In-browser motion 11→12 tier change 47→42 @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 0.48px, min wall slack 158.13u, max below target 0.00px, r=42, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03f-mobile In-browser motion 15→16 dense @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 0.48px, min wall slack 79.21u, max below target 0.00px, r=40, 61 frames (median 16.7ms, >25ms: 0)
+PASS E03g-mobile In-browser motion 18→19 tier change 38→34 @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 0.47px, min wall slack 68.31u, max below target 0.00px, r=34, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03h-mobile In-browser motion 19→20 full @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 0.55px, min wall slack 3.01u, max below target 0.00px, r=34, 62 frames (median 16.7ms, >25ms: 0)
+PASS E03i-mobile In-browser motion 20→21 overflow @390px: no penetration of orbs/bowl, descent monotonic, rebound stays above target — min orb gap 0.55px, min wall slack 3.01u, max below target 0.00px, r=34, 61 frames (median 16.7ms, >25ms: 0)
+PASS E03s-16 Stable slot policy (proposal) 16→17 @1536px: no penetration, invariants PASS, all IDs kept — min orb gap 1.00px, wall slack 154.25u, r=38
+PASS E03s-20 Stable slot policy (proposal) 20→21 @1536px: no penetration, invariants PASS, all IDs kept — min orb gap 1.16px, wall slack 3.00u, r=34
+PASS E03s-27 Stable slot policy (proposal) 27→28 @1536px: no penetration, invariants PASS, all IDs kept — min orb gap 1.16px, wall slack 3.00u, r=34
+PASS E04 Rapid ×5 requests: exactly one orb created, 4 rejected by synchronous guard — total 3→4, rejected=4, animated DOM nodes during run=1, runs=1 (active during: syn-0004)
+PASS E05 Cancel mid-fall: finalizes once, orb shown at final position, no leftover animations — reason cancelled at 361ms; 6 static orbs; 0 running animations
+PASS E06 Missing animation finish event (fall paused): watchdog finalizes at ~1180ms — watchdog at 1181ms; orb finalized; total 3
+PASS E07 Viewport resize mid-fall (1536→900): finalize once, rescaled final layout — reason resize; bowl 656→560px; 8 orbs; invariants PASS
+PASS E08 Hidden page (visibilitychange) mid-run: finalize once — reason hidden at 322ms; total 4
+PASS E09 prefers-reduced-motion from start: no closing/fall animation, final state immediately — elapsed 0.0ms; count 7 immediately; 0 running animations; no simulated modal
+PASS E10 Reduced motion switched on mid-run: finalize once, same final state — reason reduced-motion at 358ms
+PASS E11 Seeding restored data never plays a fall; replay re-runs motion without changing data — seed 20: 0 runs; replay: completed in 840ms (no modal), layout identical, total 20
+PASS E12 Overflow 20→21 and 40: last 20 visible, all logical IDs preserved, accurate total — 21: hidden [syn-0001], note "Showing 20 of 21 memories."; 40: visible syn-0021…syn-0040, 20 hidden, total 40
+PASS E13 Deterministic layout for identical ordered inputs (reload + reseed) — 16-orb layout byte-identical across reload (r=40)
+PASS E14-1536 Responsive 1536×1024: bowl 656px, no horizontal scroll, 20 orbs valid — bowl 656px, stroke 4px, 20-orb diameter 68.0px, scrollWidth 1536≤1536
+PASS E14-1024 Responsive 1024×768: bowl 656px, no horizontal scroll, 20 orbs valid — bowl 656px, stroke 4px, 20-orb diameter 68.0px, scrollWidth 1024≤1024
+PASS E14-1023 Responsive 1023×900: bowl 560px, no horizontal scroll, 20 orbs valid — bowl 560px, stroke 3px, 20-orb diameter 58.0px, scrollWidth 1023≤1023
+PASS E14-820 Responsive 820×1000: bowl 560px, no horizontal scroll, 20 orbs valid — bowl 560px, stroke 3px, 20-orb diameter 58.0px, scrollWidth 820≤820
+PASS E14-768 Responsive 768×1000: bowl 560px, no horizontal scroll, 20 orbs valid — bowl 560px, stroke 3px, 20-orb diameter 58.0px, scrollWidth 768≤768
+PASS E14-767 Responsive 767×900: bowl 310px, no horizontal scroll, 20 orbs valid — bowl 310px, stroke 2px, 20-orb diameter 32.1px, scrollWidth 767≤767
+PASS E14-390 Responsive 390×844: bowl 310px, no horizontal scroll, 20 orbs valid — bowl 310px, stroke 2px, 20-orb diameter 32.1px, scrollWidth 390≤390
+PASS E14-320 Responsive 320×640: bowl 288px, no horizontal scroll, 20 orbs valid — bowl 288px, stroke 2px, 20-orb diameter 29.8px, scrollWidth 320≤320
+PASS E15 Hover / focus / selected rings do not change orb geometry — bounding box unchanged across hover/selected/focus; aria-pressed=true; name "Test orb 0005, Nostalgia"
+PASS E16 StrictMode: one add → exactly one run and one animated node — animated nodes 1, runs 1, total 1
+PASS E17 Timing accuracy over 5 consecutive runs (desktop, 1×) — elapsed 1020/1011/1027/1028/1025 ms; mean phase starts appearing 192, falling 326, settling 759 ms
+PASS E18 Packing performance in browser (cold cache 1–20 and warm) — cold total 9.10 ms · cold max 2.70 ms · warm max 0.000 ms
+
+45 passed, 0 failed · Chrome 158.0.8127.88
